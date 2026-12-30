@@ -24,11 +24,11 @@ I am an Informatics Technician from Buenos Aires, Argentina, interested in softw
 
 ## Live Demo
 
-[Visit my portfolio](YOUR_PORTFOLIO_URL)
+[Visit my portfolio](https://jpalomino1.github.io/portafolio/)
 
 ## Contact
 
-- **LinkedIn:** [My LinkedIn](YOUR_LINKEDIN_URL)
+- **LinkedIn:** [My LinkedIn](https://www.linkedin.com/in/juana-palomino-7b2a313a4/)
 - **GitHub:** [jpalomino1](https://github.com/jpalomino1)
 - **Email:** juanapalomino1702@gmail.com
 
