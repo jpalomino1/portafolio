@@ -104,12 +104,13 @@ if (ok && !reduce) {
     const chars = splitChars(el);
     gsap.set(chars, { yPercent: 110 });
     ScrollTrigger.create({ trigger: el, start: el.closest('#marcas') ? 'top 96%' : 'top 88%', once: true,
-      onEnter: () => gsap.to(chars, { yPercent: 0, duration: el.closest('#marcas') ? .45 : .9, ease: 'expo.out', stagger: { each: el.closest('#marcas') ? .012 : .035, from: 'random' } }) });
+      onEnter: () => gsap.to(chars, { yPercent: 0, duration: el.closest('#marcas') ? .38 : .65, ease: 'expo.out', stagger: { each: el.closest('#marcas') ? .009 : .022, from: 'random' } }) });
   });
 
-  /* Aparición suave por lotes */
+  /* Aparición suave por lotes (más ágil en las secciones de FAST) */
+  const FAST = '#trabajo, #marcas, #testimonios, .art';
   ScrollTrigger.batch('.rv', { start: 'top 90%', once: true,
-    onEnter: els => gsap.to(els, { opacity: 1, y: 0, duration: 1, ease: 'power3.out', stagger: .07, overwrite: true }) });
+    onEnter: els => gsap.to(els, { opacity: 1, y: 0, duration: (i, el) => el.closest(FAST) ? .7 : 1, ease: 'power3.out', stagger: .07, overwrite: true }) });
 
   /* Sobre mí: cada palabra pasa de gris a negro con el scroll */
   const about = $('.about');
@@ -144,6 +145,9 @@ if (ok && !reduce) {
 const mainEl = $('main'), footEl = $('.foot');
 const fitFoot = () => { mainEl.style.marginBottom = isMobile ? '' : footEl.offsetHeight + 'px'; };
 fitFoot(); addEventListener('resize', fitFoot); addEventListener('load', fitFoot);
+
+/* iOS: habilita el estado :active de las cards al tocarlas */
+document.addEventListener('touchstart', () => {}, { passive: true });
 
 /* Copiar correo al tocar la tarjeta */
 $$('[data-copy]').forEach(btn => btn.addEventListener('click', async () => {
@@ -214,7 +218,7 @@ $$('.pen').forEach((el, i) => {
   const len = path.getTotalLength() * Math.max(box.width / 310, box.height / 40) * 1.1 + 20;
   gsap.set(path, { strokeDasharray: len + ' ' + len, strokeDashoffset: len, visibility: 'visible' });
   ScrollTrigger.create({ trigger: el, start: 'top 80%', once: true,
-    onEnter: () => gsap.to(path, { strokeDashoffset: 0, duration: 1.1, ease: 'power2.inOut', delay: .35 }) });
+    onEnter: () => { const fast = el.closest('#trabajo'); gsap.to(path, { strokeDashoffset: 0, duration: fast ? .8 : 1.1, ease: 'power2.inOut', delay: fast ? .2 : .35 }); } });
 });
 
 addEventListener('load', () => ok && ScrollTrigger.refresh());
