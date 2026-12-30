@@ -454,3 +454,18 @@ html[lang=en] t-es,html[lang=es] t-en{display:none}t-en.tn{font-size:12px;opacit
 @media(prefers-reduced-motion:reduce){.pj,#testimonios .comment{transition:none}.pj:hover,#testimonios .comment:hover{translate:none!important;rotate:none!important;scale:none!important}}
 @media(max-width:767px){.nv{border:2px solid #1b3041!important}}
 @media(min-width:1024px){.hero .hero__name .sans{font-size:min(10.6vw,220px)}.hero .hero__name .serif{font-size:min(11.6vw,236px)}}
+
+/* Hover de Ampacet, reutilizado en las cards de tecnologías y formación */
+.cat,.process .step{position:relative;transition:translate .5s cubic-bezier(.34,1.56,.64,1),rotate .5s cubic-bezier(.34,1.56,.64,1),scale .5s cubic-bezier(.34,1.56,.64,1),box-shadow .4s}
+@media (hover:hover){
+  .cat:hover,.process .step:hover{translate:0 -12px!important;scale:1.025!important;rotate:-1deg!important;box-shadow:0 30px 45px -24px #0f223380!important;z-index:2}
+  .cat:nth-child(even):hover,.process .step:nth-child(even):hover{rotate:1deg!important}
+}
+/* Pantallas táctiles: respuesta breve mientras se toca la card */
+@media (hover:none){
+  .cat:active,.process .step:active{translate:0 -6px!important;scale:1.01!important;box-shadow:0 20px 32px -22px #0f223380!important;z-index:2}
+}
+@media (prefers-reduced-motion:reduce){
+  .cat,.process .step{transition:none}
+  .cat:hover,.cat:active,.process .step:hover,.process .step:active{translate:none!important;rotate:none!important;scale:none!important}
+}
