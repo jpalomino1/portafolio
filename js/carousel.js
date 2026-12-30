@@ -1,0 +1,6 @@
+(()=>{const m=document.querySelector('.mq'),n=m.children.length;[...m.children].forEach(c=>{const d=c.cloneNode(true);d.setAttribute('aria-hidden','true');m.append(d)});
+let off=matchMedia('(prefers-reduced-motion: reduce)').matches,hold=0,x=0,last=0;const b=document.querySelector('[data-m="0"]'),label=()=>b.textContent=off?'Reproducir':'Pausar';label();
+const wait=()=>hold=performance.now()+1800;['pointerdown','pointermove','wheel','touchstart','touchmove'].forEach(e=>m.addEventListener(e,wait,{passive:true}));
+let sx=null;m.onpointerdown=e=>{if(e.pointerType==='mouse')sx=e.clientX+m.scrollLeft};addEventListener('pointerup',()=>sx=null);addEventListener('pointermove',e=>{if(sx!==null)m.scrollLeft=sx-e.clientX});
+document.querySelectorAll('.mqb button').forEach(k=>k.onclick=()=>{const v=+k.dataset.m;if(!v){off=!off;label();return}wait();const w=m.children[n].offsetLeft-m.children[0].offsetLeft;if(v<0&&m.scrollLeft<5)m.scrollLeft=w;m.scrollBy({left:v*(w/n),behavior:'smooth'})});
+requestAnimationFrame(function f(t){const w=m.children[n].offsetLeft-m.children[0].offsetLeft,dt=Math.min(t-last,50);last=t;if(!off&&t>hold&&sx===null&&!(matchMedia('(hover: hover)').matches&&m.matches(':hover'))){if(Math.abs(x-m.scrollLeft)>2)x=m.scrollLeft;x+=dt*.04;if(x>=w)x-=w;m.scrollLeft=x}requestAnimationFrame(f)})})()
