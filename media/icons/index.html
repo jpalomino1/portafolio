@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><link rel="preload" as="image" href="media/juana.webp" fetchpriority="high">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Juana Palomino | Backend y bases de datos</title>
+<meta name="description" content="Portfolio de Juana Palomino, Técnica en Informática.">
+<meta property="og:title" content="Portfolio de Juana Palomino, Técnica en Informática.">
+<meta property="og:image" content="Portfolio de Juana Palomino, Técnica en Informática.">
+
+
+
+<link rel="preload" href="fonts/Gambarino-Regular.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<style>/* fuentes: en línea para que carguen también al abrir el archivo local */@font-face{font-family:'Gambarino';src:url(fonts/Gambarino-Regular.woff2) format('woff2'),url(fonts/Gambarino-Regular.woff) format('woff');font-weight:400;font-display:swap}</style>
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" href="media/jp.png"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap"></head>
+<body><header class="nv"><div class="bar"><a href="#inicio" class="id"><img src="media/lock.png" alt="Juana Palomino"></a><button type="button" aria-expanded="false" aria-controls="nvm">Menú</button><div class="lang" role="group" aria-label="Idioma"><button type="button" data-l="es" aria-pressed="true" lang="es">ES</button><span aria-hidden="true">|</span><button type="button" data-l="en" aria-pressed="false" lang="en">EN</button></div><a href="#contacto" class="cta">Escríbeme</a></div><nav id="nvm"><div><a href="#inicio">Inicio</a><a href="#trabajo">Proyectos</a><a href="#sobre-mi">Sobre mí</a><a href="#blandas">Habilidades</a><a href="#marcas">Tecnologías</a><a href="#testimonios">Experiencia</a><a href="#opiniones">Testimonios</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a></div></nav></header>
+<script src="js/i18n.js"></script><script>(function(){var r=document.documentElement;if("scrollRestoration" in history)history.scrollRestoration="manual";scrollTo(0,0);if(!matchMedia("(prefers-reduced-motion: reduce)").matches){r.classList.add("has-loader");setTimeout(function(){r.classList.remove("has-loader")},9000);}})();</script>
+<!-- Entrada (como la V8): "Portfolio" sobre negro con contador; luego la página sube desde abajo -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__in"><span class="loader__word">Portfolio</span></div>
+  <span class="loader__count">0</span>
+  <span class="loader__tag">Juana Palomino</span>
+  <div class="loader__shade"></div>
+</div>
+<script>
+  (function () {
+    if (!document.documentElement.classList.contains("has-loader")) return;
+    var ld = document.querySelector(".loader"), num = ld.querySelector(".loader__count"), go = false;
+    function start() {
+      if (go) return; go = true; window.__loaderStart = performance.now(); ld.classList.add("go");
+      (function tick() {
+        var t = Math.min(1, (performance.now() - window.__loaderStart) / 900);
+        num.textContent = Math.round(100 * (t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2));
+        if (t < 1) requestAnimationFrame(tick);
+      })();
+    }
+    (document.fonts ? document.fonts.load('400 100px "Gambarino"') : Promise.resolve()).then(start, start);
+    setTimeout(start, 600);
+  })();
+</script>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-move" viewBox="0 0 24 24"><path d="M5 3l14 7-6 2-2 6z"/></symbol>
+  <symbol id="i-frame" viewBox="0 0 24 24"><path d="M7 2v20M17 2v20M2 7h20M2 17h20"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7zM18 13l-1.5-7.5L2 2l3.5 14.5L13 18zM2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></symbol>
+  <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 6V4h16v2M12 4v16M9 20h6"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 4h16v12H9l-5 4z"/></symbol>
+  <symbol id="i-idea" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></symbol>
+  <symbol id="i-script" viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6zM14 2v6h6M9 13h8M9 17h6"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></symbol>
+  <symbol id="i-cut" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></symbol>
+  <symbol id="i-hash" viewBox="0 0 24 24"><path d="M4 9h16M4 15h16M10 3L8 21M16 3l-2 18"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+</defs></svg>
+
+<header class="top">
+  <a href="#inicio" class="logo go" aria-label="Juana, inicio"><img class="lg" src="media/lock.png" alt="Juana Palomino"></a>
+</header>
+
+<!-- Barra de herramientas flotante: es el menú -->
+<nav class="dock" aria-label="Principal">
+  <span class="dock__pill" aria-hidden="true"></span>
+  <a href="#trabajo" class="go">Proyectos</a>
+  <a href="#sobre-mi" class="go">Sobre mí</a>
+  <a href="#marcas" class="go">Stack</a>
+  
+  <a href="#testimonios" class="go">Experiencia</a>
+  <a href="#contacto" class="go">Contacto</a>
+  <button class="dock__menu" type="button" aria-expanded="false" aria-controls="panel">Menú</button>
+</nav>
+
+<div class="panel" id="panel" aria-hidden="true">
+  <div class="panel__overlay"></div>
+  <div class="panel__box">
+    <button class="panel__close" type="button">Cerrar ×</button>
+    <a href="#trabajo" class="go">Proyectos</a>
+    <a href="#sobre-mi" class="go">Sobre mí</a>
+    <a href="#marcas" class="go">Stack</a>
+    
+    <a href="#testimonios" class="go">Experiencia</a>
+    <a href="#contacto" class="go">Contacto</a>
+  </div>
+</div>
+
+<div class="page">
+<main>
+  <!-- HERO: cuadrícula con fotos y colores, título al centro como lienzo de diseño -->
+  <section class="hero" id="inicio" aria-label="Juana Palomino">
+    <!-- Fotos de fondo: se asoman por los huecos de las celdas, en formas escalonadas -->
+    <div class="tile ph" style="--d:1/1/4/4;--m:1/1/3/4"><img src="media/art-bg.jpg" alt="" fetchpriority="high" style="object-position:48% 30%"></div>
+    <div class="tile ph" style="--d:1/9/4/13;--m:1/5/3/7"><img src="media/art-bg.jpg" alt="" style="object-position:50% 35%"></div>
+    <!-- Abajo: texturas de pincel naranja y amarilla que se asoman entre las celdas -->
+    <div class="tile ph" style="--d:5/1/8/7;--m:7/1/11/4"><img src="media/tex-orange.jpg" alt="" style="object-position:30% 70%"></div>
+    <div class="tile ph" style="--d:5/7/8/13;--m:7/4/11/7"><img src="media/tex-yellow.jpg" alt="" style="object-position:70% 60%"></div>
+    <!-- Encima, celda por celda: blancas (el centro), de cuadrícula y de color -->
+    <span class="cl c m-off" style="--d:1/4/2/5" aria-hidden="true"></span>
+    <span class="cl k m-off" style="--d:1/5/2/6;--c:var(--lime)" aria-hidden="true"></span>
+    <span class="cl c m-off" style="--d:1/6/2/7" aria-hidden="true"></span>
+    <span class="cl c m-off" style="--d:1/7/2/8" aria-hidden="true"></span>
+    <span class="cl c m-off" style="--d:1/8/2/9" aria-hidden="true"></span>
+    <span class="cl c m-off" style="--d:1/12/2/13" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:2/4/3/5" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:2/5/3/6" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:2/6/3/7" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:2/7/3/8" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:2/8/3/9" aria-hidden="true"></span>
+    <span class="cl c m-off" style="--d:2/9/3/10" aria-hidden="true"></span>
+    <span class="cl k m-off" style="--d:2/12/3/13;--c:var(--orange)" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:3/3/4/4" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:3/4/4/5" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:3/5/4/6" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:3/6/4/7" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:3/7/4/8" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:3/8/4/9" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:3/9/4/10" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:3/10/4/11" aria-hidden="true"></span>
+    <span class="cl c m-off" style="--d:3/11/4/12" aria-hidden="true"></span>
+    <span class="cl c m-off" style="--d:4/1/5/2" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:4/2/5/3" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:4/3/5/4" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:4/4/5/5" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:4/5/5/6" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:4/6/5/7" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:4/7/5/8" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:4/8/5/9" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:4/9/5/10" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:4/10/5/11" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:4/11/5/12" aria-hidden="true"></span>
+    <span class="cl c m-off" style="--d:4/12/5/13" aria-hidden="true"></span>
+    <span class="cl c m-off" style="--d:5/2/6/3" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:5/3/6/4" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:5/4/6/5" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:5/5/6/6" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:5/6/6/7" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:5/7/6/8" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:5/8/6/9" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:5/9/6/10" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:5/10/6/11" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:5/11/6/12" aria-hidden="true"></span>
+    <span class="cl c m-off" style="--d:6/3/7/4" aria-hidden="true"></span>
+    <span class="cl k m-off" style="--d:6/4/7/5;--c:var(--yellow)" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:6/5/7/6" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:6/6/7/7" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:6/7/7/8" aria-hidden="true"></span>
+    <span class="cl w m-off" style="--d:6/8/7/9" aria-hidden="true"></span>
+    <span class="cl c m-off" style="--d:6/9/7/10" aria-hidden="true"></span>
+    <span class="cl k m-off" style="--d:7/3/8/4;--c:var(--blue)" aria-hidden="true"></span>
+    <span class="cl c m-off" style="--d:7/4/8/5" aria-hidden="true"></span>
+    <span class="cl c m-off" style="--d:7/5/8/6" aria-hidden="true"></span>
+    <span class="cl k m-off" style="--d:7/9/8/10;--c:var(--violet)" aria-hidden="true"></span>
+    <span class="cl k d-off" style="--m:1/4/2/5;--c:var(--lime)" aria-hidden="true"></span>
+    <span class="cl c d-off" style="--m:2/4/3/5" aria-hidden="true"></span>
+    <span class="cl c d-off" style="--m:3/1/4/2" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:3/2/4/3" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:3/3/4/4" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:3/4/4/5" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:3/5/4/6" aria-hidden="true"></span>
+    <span class="cl k d-off" style="--m:3/6/4/7;--c:var(--orange)" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:4/1/5/2" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:4/2/5/3" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:4/3/5/4" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:4/4/5/5" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:4/5/5/6" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:4/6/5/7" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:5/1/6/2" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:5/2/6/3" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:5/3/6/4" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:5/4/6/5" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:5/5/6/6" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:5/6/6/7" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:6/1/7/2" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:6/2/7/3" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:6/3/7/4" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:6/4/7/5" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:6/5/7/6" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:6/6/7/7" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:7/3/8/4" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:7/4/8/5" aria-hidden="true"></span>
+    <span class="cl w d-off" style="--m:7/5/8/6" aria-hidden="true"></span>
+    <span class="cl c d-off" style="--m:7/6/8/7" aria-hidden="true"></span>
+    <span class="cl k d-off" style="--m:8/3/9/4;--c:var(--yellow)" aria-hidden="true"></span>
+    <span class="cl c d-off" style="--m:9/3/10/4" aria-hidden="true"></span>
+    <span class="cl k d-off" style="--m:10/3/11/4;--c:var(--blue)" aria-hidden="true"></span>
+    <div class="hero__title">
+      <img class="hero__foto" fetchpriority="high" width="1280" height="853" src="media/juana.webp" alt="Juana Palomino"><div class="hero__txt"><p class="hero__kicker">Técnica en Informática</p><p class="hero__loc">Argentina <svg viewBox="0 0 9 6" width="24" height="16" aria-hidden="true"><path fill="#74acdf" d="M0 0h9v6H0z"/><path fill="#fff" d="M0 2h9v2H0z"/><circle fill="#f6b40e" cx="4.5" cy="3" r=".7"/></svg></p><h1 class="hero__name"><span class="serif">Juana</span><span class="sans">Palomino</span></h1><p class="hero__sub"><span>Backend · Bases de datos<br>APIs · IA</span><span>Desarrollo<br>de software</span></p></div>
+    </div>
+  </section>
+
+  <div class="ruler" aria-hidden="true"><div class="ruler__q"><span>0</span><i><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></i></div><div class="ruler__q"><span>360</span><i><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></i></div><div class="ruler__q"><span>720</span><i><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></i></div><div class="ruler__q"><span>1080</span><i><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></i></div></div>
+
+  <!-- NÚMEROS -->
+  <section class="numbers"><div class="num rv"><b>2026</b><span>pasantía en Ampacet</span></div><div class="num rv"><b>2027</b><span>Ingeniería en UNPAZ</span></div><div class="num rv"><b>B2</b><span>inglés (Upper Intermediate), Cultural Inglesa de Buenos Aires · español nativo</span></div><div class="num is-social rv"><a href="#trabajo" class="go">Proyectos <span>↓</span></a><a href="https://www.linkedin.com/in/juana-palomino-7b2a313a4" target="_blank" rel="noopener">LinkedIn <span>↗</span></a></div></section>
+
+  <!-- MI TRABAJO -->
+  <section class="section" id="trabajo">
+    <div class="wrap">
+      <div class="s-head">
+        <div><span class="tag rv"><i></i>Proyectos</span><h2 class="t-l split">Lo que estuve <span class="sans pen">construyendo</span></h2></div>
+        <p class="lead rv">Deslizá para recorrerlos o pausá el movimiento.</p>
+      </div>
+      <div class="mq" tabindex="0" aria-label="Proyectos"><article class="pj"><div class="frame__media"><img src="media/p0.svg" alt="NEVULA" draggable="false"></div><h3>NEVULA</h3><p>Plataforma de gestión de equipos de trabajo. El enlace es una presentación de qué trata y cómo funciona.</p><small>PHP · MySQL · Python · FastAPI</small><a class="go-p" href="https://jpalomino1.github.io/Nevula-Landing/" target="_blank" rel="noopener">Ver presentación ↗</a></article><article class="pj"><div class="frame__media"><img src="media/p1.svg" alt="Detective Virtual" draggable="false"></div><h3>Detective Virtual</h3><p>Aplicación web con temática detectivesca, con la lógica del sistema separada del manejo de datos. Funciona en entorno local.</p><small>Node.js · Express · MySQL</small></article><article class="pj"><div class="frame__media"><img src="media/p2.svg" alt="Vinos y Algo Más" draggable="false"></div><h3>Vinos y Algo Más</h3><p>Landing page para una vinoteca familiar.</p><small>Landing page</small></article><article class="pj"><div class="frame__media"><img src="https://girasol-ceramica.juanadev.workers.dev/assets/img/87-590.webp" alt="Girasol" draggable="false" onerror="this.onerror=null;this.src='media/p1.svg'"></div><h3>Girasol</h3><p>Landing page para un emprendimiento de cerámica.</p><small>Landing page · Cloudflare Workers</small><a class="go-p" href="https://girasol-ceramica.juanadev.workers.dev/" target="_blank" rel="noopener">Visitar sitio ↗</a></article><article class="pj"><div class="frame__media"><img src="https://afrika-tesis.netlify.app/img/hero.webp" alt="Afrika" draggable="false" onerror="this.onerror=null;this.src='media/p4.svg'"></div><h3>Afrika</h3><p>Landing page para una marca de alfajores, desarrollada por sus creadores como parte de su tesis.</p><small>Landing page · Netlify</small><a class="go-p" href="https://afrika-tesis.netlify.app/" target="_blank" rel="noopener">Visitar sitio ↗</a></article><article class="pj"><div class="frame__media"><img src="media/p5.svg" alt="Mapa interactivo" draggable="false"></div><h3>Mapa interactivo</h3><p>Experiencia interactiva con gráficos 3D e interacción visual.</p><small>Three.js</small><a class="go-p" href="https://jpalomino1.github.io/mapa-interactivo/" target="_blank" rel="noopener">Explorar mapa 3D ↗</a></article></div><div class="mqb"><button type="button" data-m="-1" aria-label="Anterior">←</button><button type="button" data-m="0">Pausar</button><button type="button" data-m="1" aria-label="Siguiente">→</button></div>
+      </div>
+    
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section class="section grid-bg" id="sobre-mi" style="--cell:80px">
+    <div class="wrap">
+      <span class="tag rv" style="margin-bottom:30px"><i></i>Sobre mí</span>
+      <div class="me"><img src="media/juana.webp" alt="Juana Palomino sonriendo"><div><p class="about">Hola, soy <span class="pen">Juana</span>.</p><p class="bio">Soy Técnica en Informática y me interesa el desarrollo de software, especialmente la creación de sistemas, el trabajo con bases de datos y la integración de tecnologías. Disfruto aprender, experimentar con nuevas herramientas y llevar ideas a proyectos reales. Actualmente me preparo para comenzar Ingeniería en Informática.</p></div></div>
+      <div class="process">
+        <div class="step rv"><i style="--c:var(--lime)"><svg class="ic"><use href="#i-idea"/></svg></i><div><b>Técnica en Informática</b><small>Profesional y Personal, E.E.S.T. N.º 3 Roberto Arlt</small></div></div>
+        <div class="step rv"><i style="--c:var(--violet)"><svg class="ic"><use href="#i-script"/></svg></i><div><b>Ingeniería en Informática</b><small>UNPAZ, inicio previsto 2027</small></div></div><div class="step rv"><i>EN</i><div><b>Inglés B2</b><small>Upper Intermediate, Cultural Inglesa de Buenos Aires</small></div></div>
+        
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- BANDA ARTÍSTICA -->
+  <section class="art" aria-label="Contenido que se siente real">
+    <div class="art__bg" aria-hidden="true"><img src="media/art-bg.jpg?v=2" alt="" loading="lazy"></div>
+    <div class="art__in">
+      <p class="art__t split">Siempre con ganas <br><span class="sans">de seguir</span> creciendo</p>
+      <a class="art__btn rv" href="https://wa.me/5491167960672?text=%C2%A1Hola%21%20Estuve%20viendo%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20contactarte.%20%F0%9F%91%8B" target="_blank" rel="noopener">Escribime por WhatsApp ↗</a>
+    </div>
+  </section>
+
+  <!-- MARCAS -->
+  <section class="section" id="blandas"><div class="wrap"><h2 class="t-l">Habilidades <span class="sans">blandas</span></h2><ul class="soft"><li class="rv"><svg viewBox="0 0 100 86" aria-hidden="true"><circle cx="34" cy="30" r="12"/><circle cx="66" cy="30" r="12"/><circle cx="50" cy="58" r="12"/></svg><b>Trabajo en equipo</b></li><li class="rv"><svg viewBox="0 0 100 86" aria-hidden="true"><path d="M12 18h46v30H30l-10 9v-9h-8zM48 40h40v28h-6v9l-10-9H48z"/></svg><b>Comunicación</b></li><li class="rv"><svg viewBox="0 0 100 86" aria-hidden="true"><path d="M18 22h24a8 8 0 1 1 16 0h24v22a8 8 0 1 0 0 16v12H18z"/></svg><b>Resolución de problemas</b></li><li class="rv"><svg viewBox="0 0 100 86" aria-hidden="true"><path d="M10 55C30 5 45 75 62 40S85 30 90 25M76 22l14 3-4 14"/></svg><b>Adaptabilidad</b></li><li class="rv"><svg viewBox="0 0 100 86" aria-hidden="true"><path d="M16 16h30v22H16zM54 16h30v48H54zM16 46h30v18H16z"/></svg><b>Organización</b></li><li class="rv"><svg viewBox="0 0 100 86" aria-hidden="true"><path d="M12 68h20V54h20V40h20V26h16M72 14h16v12"/></svg><b>Aprendizaje continuo</b></li><li class="rv"><svg viewBox="0 0 100 86" aria-hidden="true"><path d="M50 10l32 12v20c0 20-14 30-32 36-18-6-32-16-32-36V22zM36 43l10 10 20-21"/></svg><b>Responsabilidad</b></li><li class="rv"><svg viewBox="0 0 100 86" aria-hidden="true"><circle cx="42" cy="36" r="24"/><path d="M60 54l24 22M30 44V34M42 44V24M54 44V30"/></svg><b>Pensamiento analítico</b></li></ul></div></section><section class="section" id="marcas">
+    <div class="wrap">
+      <div class="s-head">
+        <div><span class="tag rv"><i></i>Stack</span><h2 class="t-l split">Tecnologías con las que <span class="sans">trabajo</span></h2></div>
+      </div>
+      <div class="cats"><div class="cat rv"><h3>Backend</h3><p>Proyectos con PHP, Node.js y Express. APIs y arquitectura, en aprendizaje.</p><ul><li><img src="media/icons/php-original.svg" alt="" loading="lazy" onerror="this.remove()">PHP</li><li><img src="media/icons/nodejs-original.svg" alt="" loading="lazy" onerror="this.remove()">Node.js</li><li><img src="media/icons/express-original.svg" alt="" loading="lazy" onerror="this.remove()">Express</li><li><img src="media/icons/fastapi-original.svg" alt="" loading="lazy" onerror="this.remove()">FastAPI</li><li><img src="media/icons/laravel-original.svg" alt="" loading="lazy" onerror="this.remove()">Laravel (en aprendizaje)</li></ul></div>
+      <div class="cat rv"><h3>Bases de datos SQL</h3><p>Trabajo y modelado de datos.</p><ul><li><img src="media/icons/mysql-original.svg" alt="" loading="lazy" onerror="this.remove()">MySQL</li><li><img src="media/icons/mariadb-original.svg" alt="" loading="lazy" onerror="this.remove()">MariaDB</li><li><img src="media/icons/postgresql-original.svg" alt="" loading="lazy" onerror="this.remove()">PostgreSQL</li></ul></div>
+      <div class="cat rv"><h3>Frontend</h3><p>Maquetado de interfaces y landing pages.</p><ul><li><img src="media/icons/html5-original.svg" alt="" loading="lazy" onerror="this.remove()">HTML</li><li><img src="media/icons/css3-original.svg" alt="" loading="lazy" onerror="this.remove()">CSS</li><li><img src="media/icons/javascript-original.svg" alt="" loading="lazy" onerror="this.remove()">JavaScript</li></ul></div>
+      <div class="cat rv"><h3>Lenguajes</h3><p>Base de mis proyectos web y sistemas.</p><ul><li><img src="media/icons/python-original.svg" alt="" loading="lazy" onerror="this.remove()">Python</li><li><img src="media/icons/java-original.svg" alt="" loading="lazy" onerror="this.remove()">Java</li><li><img src="media/icons/cplusplus-original.svg" alt="" loading="lazy" onerror="this.remove()">C++</li></ul></div>
+      <div class="cat rv"><h3>Inteligencia artificial</h3><p>Python, IA y Machine Learning: interés y aprendizaje.</p><ul><li><img src="media/icons/python-original.svg" alt="" loading="lazy" onerror="this.remove()">Python</li><li><img src="media/icons/rasa.svg" alt="" loading="lazy" onerror="this.remove()">Rasa</li><li>EasyOCR</li></ul></div>
+      <div class="cat rv"><h3>Herramientas y tecnologías</h3><p>Versionado y entorno local.</p><ul><li><img src="media/icons/git-original.svg" alt="" loading="lazy" onerror="this.remove()">Git</li><li><img src="media/icons/github-original.svg" alt="" loading="lazy" onerror="this.remove()">GitHub</li><li><img src="media/icons/xampp.svg" alt="" loading="lazy" onerror="this.remove()">XAMPP</li><li><img src="media/icons/cloudflarepages.svg" alt="" loading="lazy" onerror="this.remove()">Cloudflare Pages</li><li><img src="media/icons/gitlab-original.svg" alt="" loading="lazy" onerror="this.remove()">GitLab</li></ul></div>
+      <div class="cat rv"><h3>Infraestructura</h3><p>Soporte en mi pasantía. Cloud, como interés.</p><ul><li><img src="media/icons/windows11-original.svg" alt="" loading="lazy" onerror="this.remove()">Windows Server</li><li>Active Directory</li></ul></div>
+      <div class="cat rv"><h3>Hosting y despliegue</h3><p>Plataformas que utilizo o considero para publicar proyectos, por sus opciones gratuitas.</p><ul><li><img src="media/icons/netlify.svg" alt="" loading="lazy" onerror="this.remove()">Netlify</li><li><img src="media/icons/githubpages.svg" alt="" loading="lazy" onerror="this.remove()">GitHub Pages</li><li><img src="media/icons/cloudflarepages.svg" alt="" loading="lazy" onerror="this.remove()">Cloudflare Pages</li><li><img src="media/icons/cloudflareworkers.svg" alt="" loading="lazy" onerror="this.remove()">Cloudflare Workers</li></ul></div></div>
+      </div>
+    
+  </section>
+
+  <!-- NICHOS: panel de capas -->
+  
+
+  <!-- TESTIMONIOS: comentarios -->
+  <section class="section grid-bg" id="testimonios" style="--cell:80px">
+    <div class="wrap">
+      <div class="s-head">
+        <div><span class="tag rv"><i></i>Experiencia</span><h2 class="t-l split">Ampacet <span class="sans">Corporation</span></h2></div>
+      </div>
+      <div class="comments"><figure class="comment rv"><div class="comment__head"><span class="pin">01</span><div><b>Usuarios</b><small>Pasante de Informática · 2026</small></div></div><p>Atención y asistencia a usuarios, con resolución y seguimiento de incidentes informáticos.</p><div class="comment__foot"><span>Ampacet</span><span>✓ Pasantía</span></div></figure><figure class="comment rv"><div class="comment__head"><span class="pin">02</span><div><b>Equipos</b><small>Pasante de Informática · 2026</small></div></div><p>Configuración de equipos y puestos de trabajo, soporte técnico y resolución de problemas.</p><div class="comment__foot"><span>Ampacet</span><span>✓ Pasantía</span></div></figure><figure class="comment rv"><div class="comment__head"><span class="pin">03</span><div><b>Infraestructura</b><small>Pasante de Informática · 2026</small></div></div><p>Trabajo con Windows Server y Active Directory, y colaboración en tareas operativas del equipo de informática.</p><div class="comment__foot"><span>Ampacet</span><span>✓ Pasantía</span></div></figure>
+      </div>
+    </div>
+  </section><section class="section" id="opiniones"><div class="wrap"><div class="s-head"><h2 class="t-l">Testimonios</h2></div><p class="swipe-hint">Deslizá para ver más →</p><div class="t-row"><figure class="t-card" tabindex="0"><div class="t-content"><div class="comment__head"><span class="pin">C</span><div><b>Celeste</b><small>Proyecto: Afrika</small></div></div><div class="stars" role="img" aria-label="5 de 5 estrellas">★★★★★</div><p>“Juana nos ayudó muchísimo a transformar nuestra idea en una página web. Supo interpretar la identidad de nuestro alfajor y encontrar una manera atractiva de presentar el producto. Fue una gran ayuda para nuestro proyecto de tesis.”</p><t-en class="tn">Translated from Spanish</t-en></div></figure><figure class="t-card" tabindex="0"><div class="t-content"><div class="comment__head"><span class="pin">M</span><div><b>Malen</b><small>Proyecto: NEVULA</small></div></div><div class="stars" role="img" aria-label="5 de 5 estrellas">★★★★★</div><p>“En NEVULA consideré a Juana una de las líderes del equipo. Valoro su compromiso, sus ideas y sus aportes. Colaboró, resolvió problemas y trabajó muy bien en equipo para que el proyecto avanzara.”</p><t-en class="tn">Translated from Spanish</t-en></div></figure><figure class="t-card" tabindex="0"><div class="t-content"><div class="comment__head"><span class="pin">M</span><div><b>Marta</b><small>Proyecto: Girasol</small></div></div><div class="stars" role="img" aria-label="5 de 5 estrellas">★★★★★</div><p>“Juana logró reflejar la identidad de nuestro emprendimiento en la página. Nos gustó mucho cómo organizó los productos y cuidó los detalles visuales. El resultado quedó muy lindo y fácil de recorrer.”</p><t-en class="tn">Translated from Spanish</t-en></div></figure><figure class="t-card" tabindex="0"><div class="t-content"><div class="comment__head"><span class="pin">D</span><div><b>Darío</b><small>Proyecto: Vinos y Algo Más</small></div></div><div class="stars" role="img" aria-label="5 de 5 estrellas">★★★★★</div><p>“Juana entendió lo que queríamos transmitir con nuestro negocio y lo llevó a una página moderna y atractiva. Nos gustó especialmente cómo presentó los vinos y la identidad familiar de la vinoteca.”</p><t-en class="tn">Translated from Spanish</t-en></div></figure></div></div></section>
+
+  <!-- CONTACTO + FOOTER -->
+  <section class="mwg" id="ideas"><div class="pin-height"><div class="mwg-pin"><h2 class="serif">Ideas que<br>toman forma</h2><div class="orbit"><div class="media-wrapper" style="z-index:10"><div class="media" style="background:#24606b;color:#f7f9fa"><svg viewBox="0 0 100 100"><path d="M32 28L14 50l18 22M68 28l18 22-18 22M56 20L44 80"/></svg><b>Programar</b></div></div><div class="media-wrapper" style="z-index:1"><div class="media" style="background:#b9d3de;color:#0f2233"><svg viewBox="0 0 100 100"><ellipse cx="50" cy="24" rx="30" ry="10"/><path d="M20 24v52c0 14 60 14 60 0V24M20 50c0 14 60 14 60 0"/></svg><b>Bases de datos</b></div></div><div class="media-wrapper" style="z-index:1"><div class="media" style="background:#0f2233;color:#f7f9fa"><svg viewBox="0 0 100 100"><circle cx="22" cy="30" r="8"/><circle cx="22" cy="70" r="8"/><circle cx="54" cy="50" r="10"/><circle cx="82" cy="50" r="7"/><path d="M29 34l17 11M29 66l17-11M64 50h11"/></svg><b>IA</b></div></div><div class="media-wrapper" style="z-index:1"><div class="media" style="background:#cfdde4;color:#0f2233"><svg viewBox="0 0 100 100"><path d="M16 20h68v60H16zM16 36h68M28 52h22M28 66h40"/></svg><b>Proyectos</b></div></div><div class="media-wrapper" style="z-index:1"><div class="media" style="background:#7fa6b4;color:#0f2233"><svg viewBox="0 0 100 100"><path d="M36 30c-20 0-8 20-20 20 12 0 0 20 20 20M64 30c20 0 8 20 20 20-12 0 0 20-20 20M42 50h16"/></svg><b>APIs</b></div></div><div class="media-wrapper" style="z-index:1"><div class="media" style="background:#a9b8c9;color:#0f2233"><svg viewBox="0 0 100 100"><path d="M50 14c-30 0-32 36-12 46v12h24V60c20-10 18-46-12-46zM40 84h20"/></svg><b>Creatividad</b></div></div><div class="media-wrapper" style="z-index:1"><div class="media" style="background:#8095ad;color:#f7f9fa"><svg viewBox="0 0 100 100"><path d="M18 18h64v22H18zM18 54h64v22H18zM28 29h6M28 65h6"/></svg><b>Sistemas</b></div></div><div class="media-wrapper" style="z-index:1"><div class="media" style="background:#dbe8ee;color:#0f2233"><svg viewBox="0 0 100 100"><path d="M12 34l38-18 38 18-38 18zM28 44v22c12 12 32 12 44 0V44M88 34v26"/></svg><b>Aprender</b></div></div></div></div></div></section><section class="section" id="faq"><div class="faq"><h2 class="t-l">Preguntas <span class="sans">frecuentes</span></h2><div><div class="q on"><button type="button" aria-expanded="true"><span>¿Qué tipo de proyectos desarrollo?</span><i></i></button><div class="a"><div><p>Proyectos web y sistemas: NEVULA, Detective Virtual, landing pages y un mapa interactivo con Three.js.</p></div></div></div><div class="q"><button type="button" aria-expanded="false"><span>¿Qué tecnologías utilizo?</span><i></i></button><div class="a"><div><p>PHP, JavaScript, Python, Node.js, Express, MySQL, HTML y CSS, entre otras. Laravel lo estoy aprendiendo.</p></div></div></div><div class="q"><button type="button" aria-expanded="false"><span>¿Cuál es mi formación académica?</span><i></i></button><div class="a"><div><p>Soy Técnica en Informática Profesional y Personal (E.E.S.T. N.º 3 Roberto Arlt) y en 2027 comienzo Ingeniería en Informática en UNPAZ.</p></div></div></div><div class="q"><button type="button" aria-expanded="false"><span>¿Tengo experiencia trabajando en equipo?</span><i></i></button><div class="a"><div><p>Sí. NEVULA fue un proyecto en equipo, y en mi pasantía en Ampacet colaboré con el equipo de informática.</p></div></div></div><div class="q"><button type="button" aria-expanded="false"><span>¿Qué oportunidades me interesan?</span><i></i></button><div class="a"><div><p>Oportunidades junior donde pueda aportar y seguir creciendo, especialmente en backend, bases de datos y desarrollo de sistemas.</p></div></div></div><div class="q"><button type="button" aria-expanded="false"><span>¿Cómo pueden contactarme?</span><i></i></button><div class="a"><div><p>Por email, WhatsApp o LinkedIn. Los accesos están en la sección de contacto.</p></div></div></div></div></div></section><section class="contact" id="contacto"><div class="colab"><div><p>¿Tenés una oportunidad laboral, un proyecto o una propuesta de colaboración? Escribime y conversamos.</p><small>© 2026 Juana Palomino · Tortuguitas, Buenos Aires, Argentina</small></div><div class="rows"><a href="cv/Juana_Palomino_CV_ES.pdf" class="row-cv dlcv" download><b>Descargar CV</b><em>↓</em></a><a href="mailto:juanapalomino1702@gmail.com" ><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg><b>Email</b><small>juanapalomino1702@gmail.com</small><em>↗</em></a><a href="https://www.linkedin.com/in/juana-palomino-7b2a313a4" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M5 9v11M5 4v1M10 20V9m0 4c2-5 9-5 9 1v6"/></svg><b>LinkedIn</b><small>Juana Palomino</small><em>↗</em></a><a href="https://github.com/jpalomino1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M9 8l-4 4 4 4M15 8l4 4-4 4"/></svg><b>GitHub</b><small>jpalomino1</small><em>↗</em></a><a href="https://wa.me/5491167960672?text=%C2%A1Hola%21%20Estuve%20viendo%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20contactarte.%20%F0%9F%91%8B" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 20l1.5-4.5A8 8 0 1 1 8.500 18.5z"/></svg><b>WhatsApp</b><small>+54 9 11 6796-0672</small><em>↗</em></a></div></div></section>
+</main>
+</div>
+
+<!-- Footer revelado: queda fijo detrás y el contenido se desliza hacia arriba descubriéndolo (desktop) -->
+<footer class="foot">
+  <img class="lgf" src="media/full.png" alt="Juana Palomino, Software Developer">
+  <div class="foot__strip" aria-hidden="true"><i style="--c:var(--lime)"></i><i></i><i style="--c:var(--ink)"></i><i></i><i></i><i style="--c:var(--orange)"></i><i></i><i style="--c:var(--blue)"></i><i></i><i></i><i style="--c:var(--violet)"></i><i style="--c:var(--yellow)"></i></div>
+  <div class="foot__bottom"><span>© 2026 Juana Palomino</span><span>Tortuguitas, Buenos Aires</span></div>
+</footer>
+
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/lenis.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/carousel.js"></script><div class="soc"><a href="cv/Juana_Palomino_CV_ES.pdf" class="soc-cv dlcv" download>Descargar CV</a><a href="https://wa.me/5491167960672?text=%C2%A1Hola%21%20Estuve%20viendo%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20contactarte.%20%F0%9F%91%8B" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="media/icons/whatsapp-24606b.svg" alt="Wh" onerror="this.replaceWith('WA')"></a><a href="https://github.com/jpalomino1" target="_blank" rel="noopener" aria-label="GitHub"><img src="media/icons/github-original.svg" alt="Gi" onerror="this.replaceWith('GH')"></a><a href="https://www.linkedin.com/in/juana-palomino-7b2a313a4" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="media/icons/linkedin-original.svg" alt="Li" onerror="this.replaceWith('in')"></a></div><script src="js/sections.js"></script><script src="js/nav.js"></script><script src="js/mobile.js"></script></body>
+</html>
