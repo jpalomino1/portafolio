@@ -103,14 +103,13 @@ if (ok && !reduce) {
   $$('.split').forEach(el => {
     const chars = splitChars(el);
     gsap.set(chars, { yPercent: 110 });
-    ScrollTrigger.create({ trigger: el, start: el.closest('#marcas') ? 'top 96%' : 'top 88%', once: true,
-      onEnter: () => gsap.to(chars, { yPercent: 0, duration: el.closest('#marcas') ? .38 : .65, ease: 'expo.out', stagger: { each: el.closest('#marcas') ? .009 : .022, from: 'random' } }) });
+    ScrollTrigger.create({ trigger: el, start: 'top 98%', once: true,
+      onEnter: () => gsap.to(chars, { yPercent: 0, duration: .3, ease: 'power2.out', stagger: { each: .006, from: 'random' } }) });
   });
 
-  /* Aparición suave por lotes (más ágil en las secciones de FAST) */
-  const FAST = '#trabajo, #marcas, #testimonios, .art';
-  ScrollTrigger.batch('.rv', { start: 'top 90%', once: true,
-    onEnter: els => gsap.to(els, { opacity: 1, y: 0, duration: (i, el) => el.closest(FAST) ? .7 : 1, ease: 'power3.out', stagger: .07, overwrite: true }) });
+  /* Aparición suave por lotes */
+  ScrollTrigger.batch('.rv', { start: 'top 98%', once: true,
+    onEnter: els => gsap.to(els, { opacity: 1, y: 0, duration: .3, ease: 'power2.out', stagger: .02, overwrite: true }) });
 
   /* Sobre mí: cada palabra pasa de gris a negro con el scroll */
   const about = $('.about');
@@ -125,7 +124,7 @@ if (ok && !reduce) {
   wrap(about);
   const words = $$('.w, .pill-img, .hl', about);
   gsap.set(words, { opacity: .15 });
-  gsap.to(words, { opacity: 1, ease: 'none', stagger: .1, scrollTrigger: { trigger: about, start: 'top 80%', end: 'bottom 50%', scrub: true } });
+  gsap.to(words, { opacity: 1, ease: 'none', stagger: .02, scrollTrigger: { trigger: about, start: 'top 98%', end: 'top 75%', scrub: true } });
 
   const mm = gsap.matchMedia();
   mm.add('(min-width: 768px)', () => {
